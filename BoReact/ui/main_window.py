@@ -4,8 +4,8 @@ from BoReact.ui.qt import (
     QVBoxLayout, QMessageBox, QHBoxLayout, QStackedWidget,
     QToolButton, QButtonGroup, QProgressDialog  
 )
-from BoReact.ui.qt      import Qt, QThread, QSize, QTimer, QObject, Signal 
-from BoReact.ui.qt      import QPalette, QColor, QIcon, QFont
+from BoReact.ui.qt import Qt, QThread, QSize, QTimer, QObject, Signal 
+from BoReact.ui.qt import QPalette, QColor, QIcon, QFont
 
 from BoReact.utils import resource_path
 from BoReact.ui.optimization_panel.bayesian_panel import BayesianOptPanel
