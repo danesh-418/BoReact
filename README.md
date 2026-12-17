@@ -37,6 +37,11 @@ uv tool install git+https://github.com/danesh-418/BoReact
 # Run BoReact
 boreact
 ```
+### How to update
+Update with the following command:
+```shell
+uv tool upgrade BoReact
+```
 ### Complete Windows installation process
 
 First, open powershell, and run this command to install `uv`:
