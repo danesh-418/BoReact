@@ -59,7 +59,7 @@ class MainWindow(QMainWindow):
 
 
 
-if __name__ == '__main__':
+def main():
     app = QApplication(sys.argv)
 
     # ─── 2) Switch to Fusion style ─────────────────────────────────────────────
@@ -107,3 +107,5 @@ if __name__ == '__main__':
     win.showMaximized()
     win.setWindowIcon(icon)
     sys.exit(app.exec())
+if __name__ == '__main__':
+    main()
