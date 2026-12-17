@@ -29,8 +29,6 @@ Requirements:
 - Python 3.13
 - [`uv`](https://docs.astral.sh/uv/)
 
-From the project root:
-
 ```shell
 # Install Python 3.13 if not already installed
 uv python install 3.13
@@ -39,6 +37,22 @@ uv tool install git+https://github.com/danesh-418/BoReact
 # Run BoReact
 boreact
 ```
+### Complete Windows installation process
+
+First, open powershell, and run this command to install `uv`:
+```powershell
+winget install --id=astral-sh.uv  -e
+```
+Next, close and reopen powershell so that uv is accessible.
+Then paste in the following commands to install `BoReact`:
+```powershell
+uv tool install git+https://github.com/danesh-418/BoReact/edit/main/README.md
+```
+Finally, run `BoReact`:
+```powershell
+boreact
+```
+
 
 ## Backend module (`BoReact/reactionOptimization`)
 
