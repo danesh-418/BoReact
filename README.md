@@ -26,26 +26,18 @@ The optimization engine is based on the **[BayBE](https://emdgroup.github.io/bay
 ## Installation (with `uv`)
 
 Requirements:
-- Python **3.13+**
+- Python 3.13
 - [`uv`](https://docs.astral.sh/uv/)
 
 From the project root:
 
-```powershell
-# 1) Create environment and install dependencies from lockfile
-uv sync
-
-# 2) Run the application
-uv run python BoReact/ui/main_window.py
-```
-
-Optional (if you prefer explicit activation):
-
-```powershell
-uv venv
-.\.venv\Scripts\Activate.ps1
-uv pip install -e .
-python BoReact/ui/main_window.py
+```shell
+# Install Python 3.13 if not already installed
+uv python install 3.13
+# Install BoReact
+uv tool install git+https://github.com/danesh-418/BoReact
+# Run BoReact
+boreact
 ```
 
 ## Backend module (`BoReact/reactionOptimization`)
