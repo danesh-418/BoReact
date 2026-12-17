@@ -43,8 +43,12 @@ First, open powershell, and run this command to install `uv`:
 ```powershell
 winget install --id=astral-sh.uv  -e
 ```
+Install `python 3.13`:
+```powershell
+uv python install 3.13
+```
 Next, close and reopen powershell so that uv is accessible.
-Then paste in the following commands to install `BoReact`:
+Then run the following commands to install `BoReact`:
 ```powershell
 uv tool install git+https://github.com/danesh-418/BoReact/edit/main/README.md
 ```
