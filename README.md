@@ -54,7 +54,7 @@ Install `python 3.13`:
 ```powershell
 uv python install 3.13
 ```
-Next, close and reopen powershell so that uv is accessible.
+Next, close and reopen powershell so that the installed packages are accessible.
 Then run the following commands to install `BoReact`:
 ```powershell
 uv tool install git+https://github.com/danesh-418/BoReact/edit/main/README.md
