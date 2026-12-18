@@ -44,9 +44,10 @@ uv tool upgrade BoReact
 ```
 ### Complete Windows installation process
 
-First, open powershell, and run this command to install `uv`:
+First, open powershell, and run this command to install `uv` and `git`:
 ```powershell
 winget install --id=astral-sh.uv  -e
+winget install --id=Git.Git -e
 ```
 Install `python 3.13`:
 ```powershell
