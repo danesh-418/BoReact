@@ -27,6 +27,7 @@ The optimization engine is based on the **[BayBE](https://emdgroup.github.io/bay
 
 Requirements:
 - Python 3.13
+- [`git`](https://git-scm.com/)
 - [`uv`](https://docs.astral.sh/uv/)
 
 ```shell
